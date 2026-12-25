@@ -1,0 +1,11 @@
+{
+  "name": "scrape-cache",
+  "description": "Cache accepted scrape observations in SQLite with request-aware keys, explicit age limits, namespace isolation and inspectable offline examples.",
+  "topics": [
+    "python",
+    "sqlite",
+    "caching",
+    "web-scraping",
+    "data-provenance"
+  ]
+}

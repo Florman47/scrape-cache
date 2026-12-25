@@ -1,0 +1,6 @@
+{
+  "namespace": "demo-public-docs",
+  "url": "https://docs.example.test/guide",
+  "format": "markdown",
+  "options": { "onlyMainContent": true }
+}

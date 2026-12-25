@@ -1,0 +1,75 @@
+{
+  "summary": {
+    "mode": "offline-demo",
+    "scenarios": 7,
+    "collector_calls": 5,
+    "hits": 1,
+    "stored_observations": 4,
+    "cache": {
+      "entries": 3,
+      "namespaces": [
+        "another-demo",
+        "demo-public-docs"
+      ],
+      "max_entries_for_this_writer": 50
+    }
+  },
+  "decisions": [
+    {
+      "case": "cold",
+      "cache_state": "collected",
+      "lookup_state": "miss",
+      "stored": true,
+      "captured_at": "2026-12-25T00:00:00+00:00",
+      "served_at": "2026-12-25T00:00:00+00:00"
+    },
+    {
+      "case": "reuse",
+      "cache_state": "hit",
+      "lookup_state": "hit",
+      "stored": false,
+      "captured_at": "2026-12-25T00:00:00+00:00",
+      "served_at": "2026-12-25T00:00:30+00:00"
+    },
+    {
+      "case": "different-settings",
+      "cache_state": "collected",
+      "lookup_state": "miss",
+      "stored": true,
+      "captured_at": "2026-12-25T00:00:35+00:00",
+      "served_at": "2026-12-25T00:00:35+00:00"
+    },
+    {
+      "case": "different-namespace",
+      "cache_state": "collected",
+      "lookup_state": "miss",
+      "stored": true,
+      "captured_at": "2026-12-25T00:00:36+00:00",
+      "served_at": "2026-12-25T00:00:36+00:00"
+    },
+    {
+      "case": "expired",
+      "cache_state": "collected",
+      "lookup_state": "expired",
+      "stored": true,
+      "captured_at": "2026-12-25T00:01:01+00:00",
+      "served_at": "2026-12-25T00:01:01+00:00"
+    },
+    {
+      "case": "failed-page",
+      "cache_state": "not_cached",
+      "lookup_state": "miss",
+      "stored": false,
+      "captured_at": "2026-12-25T00:01:02+00:00",
+      "served_at": "2026-12-25T00:01:02+00:00"
+    },
+    {
+      "case": "clock-backwards",
+      "cache_state": "blocked_clock",
+      "lookup_state": "future_entry",
+      "stored": false,
+      "captured_at": null,
+      "served_at": "2026-12-25T00:00:50+00:00"
+    }
+  ]
+}
